@@ -6,7 +6,7 @@ import SectionHeading from "@/components/SectionHeading";
 import { projects } from "@/data/portfolio";
 
 export const metadata: Metadata = {
-  title: "Projects · Muhammad Shaheer",
+  title: "Projects",
 };
 
 export default function ProjectsPage() {

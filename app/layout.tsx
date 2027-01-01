@@ -15,7 +15,10 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Muhammad Shaheer",
+  title: {
+    default: "Muhammad Shaheer | Portfolio",
+    template: "%s | Muhammad Shaheer | Portfolio",
+  },
   description:
     "Full Stack Developer, AI Engineer, and UI&UX Designer building modern web experiences, intelligent applications, and scalable digital solutions.",
 };

@@ -6,7 +6,7 @@ import ToolCard from "@/components/ToolCard";
 import { tools } from "@/data/portfolio";
 
 export const metadata: Metadata = {
-  title: "Tools · Muhammad Shaheer",
+  title: "Tools",
 };
 
 export default function ToolsPage() {
